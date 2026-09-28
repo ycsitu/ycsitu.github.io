@@ -17,8 +17,7 @@ title: Christine Situ
 email:
 description: >- # this means to ignore newlines until "baseurl:"
   Christine's personal website
-twitter_username: username
-github_username: username
+github_username: ycsitu
 minimal_mistakes_skin: catppuccin_latte
 search: true
 
@@ -57,11 +56,11 @@ plugins:
 
 author:
   name   : "Christine Situ"
-  avatar : "/assets/images/bio-photo.jpg"
+  avatar : "/assets/images/bio-photo.png"
   bio    : "/kɹɪstiːn sɪtu/"
   links:
     - label: "Email"
-      icon: "fab fa-fw fa-twitter-square"
+      icon: "fa-solid fa-envelope"
       url: "https://twitter.com/"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
@@ -70,9 +69,11 @@ author:
       icon: "fab fa-fw fa-linkedin"
       url: "https://www.linkedin.com/in/christine-situ-446167290"
 
+# TODO: fix footer
 footer:
   links:
-    - icon: "fab fa-fw fa-github"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
       url: "https://github.com/ycsitu"
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
